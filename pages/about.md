@@ -19,7 +19,7 @@ padding: 8em
 ---
 ## About This Collection
 
-This collection features items from the State Library of North Carolina's [Digital Collections](https://digital.ncdcr.gov/) and online resources [NCpedia](https://ncpedia.org/) and [ANCHOR](https://ncpedia.org/anchor/anchor) that embody the spirit of the Juneteenth holiday. These items discuss the history of the the holiday with a focus on emancipation, freedom seeking, and the various ways that this took shape in our state. 
+This collection features items from the Library of North Carolina's [Digital Collections](https://digital.ncdcr.gov/) and online resources [NCpedia](https://ncpedia.org/) and [ANCHOR](https://ncpedia.org/anchor/anchor) that embody the spirit of the Juneteenth holiday. These items discuss the history of the the holiday with a focus on emancipation, freedom seeking, and the various ways that this took shape in our state. 
 
 {% include feature/card.html header="Juneteenth Event Calendar" alt="" heading_level="h3" text="View the Calendar" objectid="/objects/002_juneteenth_calendar.jpg" centered="true" width="50" link="https://aahc.nc.gov/programs/juneteenth/juneteenth-community-calendar"%}
 
